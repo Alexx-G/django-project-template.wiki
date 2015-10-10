@@ -123,6 +123,8 @@ Supervisor provides the `supervisorctl` tool to manage your processes. The most 
 - `supervisorctl update` - rereads configuration files and restarts a process (if needed)
 - `supervisorctl reload` - reloads supervisor daemon.
 
+*Note:* To enforce supervisor reload your updated config file you have to execute the `supervisorctl update` command.
+
 ### nginx
 Create `{{ project_name }}.conf` config file in the `/etc/nginx/sites-available/` folder.
 
@@ -160,6 +162,8 @@ Test the new config file with `sudo nginx -t`.
 Now if the test passed successfully, restart nginx service `sudo service nginx restart`.
 
 ### Troubleshooting
+
+If even after restart of nginx you see nginx default page, you have to remove `default` file from `/etc/nginx/sites-enabled/`.
 
 If you're receiving **502 Bad Gateway** error in the browser, you have to check the logs by executing
 `less /var/log/supervisor/{{ project_name }}.log` and press `Shift+G` to go to the end of file.
