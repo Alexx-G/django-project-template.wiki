@@ -153,7 +153,7 @@ Create `{{ project_name }}.conf` config file in the `/etc/nginx/sites-available/
 - {{ project_name }} - name of the project.
 - {{ path_to_static_root }} - absolute path to STATIC_ROOT from your Django configurations.
 - {{ path_to_media_root }} - absolute path to MEDIA_ROOT from your Django configuration.
-- {{ project_hostname }} - domain name for you project. E.g. my-avesome-project.com
+- {{ project_hostname }} - domain name for you project. E.g. my-awesome-project.com
 
 Enable created config by creating symbolic link in `/etc/nginx/sites-enabled/` folder, `ln -s /etc/nginx/sites-available/{{ project_name }}.conf /etc/nginx/sites-enabled/{{ project_name }}.conf`.
 Test new config file `sudo nginx -t`.
