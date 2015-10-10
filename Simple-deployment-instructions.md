@@ -8,11 +8,11 @@ Also, these instructions are verified on Debian (so they are available for most 
 
 ## Technological stack
 
-- nginx - http proxy server for handling user requests and proxy them to an application. Also nginx is used for serving static content (such as images, stylesheets, scripts and other assets).
-- Supervisor - client/server application for monitoring processes. Provides friendly interface to manage running processes.
-- uWSGI - application server for Python application via WSGI specs.
+- nginx - http proxy server for handling user requests and proxy them to an application. Also nginx is used for serving static content (such as images, stylesheets, scripts and other assets). [More details](http://nginx.org/en/docs/)
+- Supervisor - client/server application for monitoring processes. Provides friendly interface to manage running processes. [More details](http://supervisord.org/)
+- uWSGI - application server for Python application via WSGI specs. [More details](https://uwsgi-docs.readthedocs.org/en/latest/)
 - Django - Python MVC (actually ModelViewTemplate) web framework.
-- Virtualenv - tool for creating Python virtual environments.
+- Virtualenv - tool for creating Python virtual environments. [Read more](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
 
 ## Installation 
 
