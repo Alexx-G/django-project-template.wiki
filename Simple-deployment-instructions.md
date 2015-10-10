@@ -38,7 +38,7 @@ For example:
 
 ## Project setup
 
-The most easiest and fastest way to keep up to date your project is GIT. 
+The easiest and fastest way to keep up to date your project is GIT. 
 
 1. Clone/Copy your project to the server;
 2. Open the project folder;
