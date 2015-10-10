@@ -16,7 +16,7 @@ Also, these instructions are verified on Debian (so they are available for most 
 
 ## Installation 
 
-Now, you have to install some required packages (via apt-get or aptitude), this needs sudo acces.
+Now, you have to install some required packages (via apt-get or aptitude), this needs sudo access.
 
 **Server applications**
 
